@@ -23,8 +23,6 @@ Aspiring to join a Security Operations Center (SOC) or work in IAM to gain hands
 
 - Project3 [Splunk SIEM Dashboard - SOC](https://github.com/molawal2/splunk-siem-dashboard)
 
-- Project4 https://github.com/molawal2/Website-software-engineering 
-
 - 📫 How to reach me **olalekel2005@gmail.com**
 
 - 📄 Know about my experiences [file:///C:/Users/lekke/Downloads/Mohammed%20Lawal%20Resume.pdf](file:///C:/Users/lekke/Downloads/Mohammed%20Lawal%20Resume.pdf)
