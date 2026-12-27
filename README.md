@@ -2,7 +2,7 @@
 <a href="https://linkedin.com"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
 Hey there! 👋 I'm a Management Information Systems student at the University of Houston with a genuine passion for cybersecurity. I love getting hands-on with Security Operations Center (SOC) work, Identity & Access Management (IAM), and cloud security across AWS and Azure. 
-    Lately I've been really curious about how AI can level up traditional security workflows — think smarter threat detection and faster incident response. I'm currently studying for my CompTIA Security+ certification as I work toward building a career protecting systems, data, and people online. Always happy to connect and nerd out about cybersecurity!</h3>
+   
 
 ## Objective
 Aspiring to join a Security Operations Center (SOC) or work in IAM to gain hands-on experience in cybersecurity, incident response, and access management.
