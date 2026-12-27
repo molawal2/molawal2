@@ -1,4 +1,4 @@
-# Hello 👋, I'm MOHAMMED LAWAL
+# Hello 👋, I'm MOHAMMED Olaleke LAWAL
 <a href="https://linkedin.com"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
 Hey there! 👋 I'm a Management Information Systems student at the University of Houston with a genuine passion for cybersecurity. I love getting hands-on with Security Operations Center (SOC) work, Identity & Access Management (IAM), and cloud security across AWS and Azure. 
